@@ -5,6 +5,7 @@ REST API for a personal media list (Express 5, Prisma 7 with SQLite, Zod 4). Set
 ## Docs
 
 - `PRD.md`: product, features and business rules. Read it before you change API behavior, validation or data rules, and before you add a feature.
+- `ROADMAP.md`: planned tasks in priority order. Read it when you choose the next task or when a task touches a planned feature.
 
 ## Reuse before you write
 
